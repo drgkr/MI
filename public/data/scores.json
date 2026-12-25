@@ -2,6 +2,58 @@
   "schemaVersion": 1,
   "description": "Approved evidence-backed Malayalam film ratings keyed by TMDB movie ID. Films without a record remain Not Yet Rated.",
   "ratings": {
+    "1504729": {
+      "title": "Athimanoharam",
+      "assessedAt": "2026-12-25",
+      "confidence": "Medium",
+      "scores": {
+        "writing": 60,
+        "emotion": 76,
+        "pacing": 53,
+        "performances": 89,
+        "rewatch": 57,
+        "critics": 62,
+        "audience": 79
+      },
+      "sources": [
+        {
+          "name": "Manorama Online",
+          "url": "https://www.manoramaonline.com/movies/movie-reviews/2026/12/24/athimanoharam-mohanlal-movie-review.html",
+          "kind": "Lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Cinema Express",
+          "url": "https://www.cinemaexpress.com/malayalam/review/2026/Dec/24/athimanoharam-movie-review-mohanlals-most-unguarded-act-in-years-deserves-a-better-film",
+          "kind": "Second lead critic",
+          "weight": 20
+        },
+        {
+          "name": "Filmfare",
+          "url": "https://www.filmfare.com/reviews/south-movies/athimanoharam-review-beyond-the-uniform-mohanlal-finds-a-different-kind-of-heroism-87892.html",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "India Today",
+          "url": "https://www.indiatoday.in/movies/reviews/story/athimanoharam-review-mohanlal-tharun-moorthy-overlong-cop-drama-3068284-2026-12-24",
+          "kind": "Additional critic",
+          "weight": 20
+        },
+        {
+          "name": "BookMyShow opening-day audience ratings",
+          "url": "https://in.bookmyshow.com/movies/PTNM/athimanoharam/ET00524933",
+          "kind": "Audience",
+          "weight": 10
+        },
+        {
+          "name": "Reddit · r/InsideMollywood opening-day audience discussion",
+          "url": "https://www.reddit.com/r/InsideMollywood/comments/1yscw5v/athimanoharam_reviews_megathread_spoilerfree_post/",
+          "kind": "Audience",
+          "weight": 10
+        }
+      ]
+    },
     "627336": {
       "title": "L2: Empuraan",
       "assessedAt": "2026-10-24",

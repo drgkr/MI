@@ -3,6 +3,74 @@
   "weeklyNewCount": 0,
   "movies": [
     {
+      "id": 1504729,
+      "title": "Athimanoharam",
+      "originalTitle": "അതിമനോഹരം",
+      "year": "2026",
+      "releaseDate": "2026-12-24",
+      "runtime": 180,
+      "poster": "https://image.tmdb.org/t/p/w500/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/original/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Comedy",
+        "Crime",
+        "Action"
+      ],
+      "cast": [
+        {
+          "name": "Mohanlal",
+          "character": "SI T.S. Lovelajan",
+          "profile": "https://image.tmdb.org/t/p/w185/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg"
+        },
+        {
+          "name": "Meera Jasmine",
+          "character": "Naicy",
+          "profile": "https://image.tmdb.org/t/p/w185/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg"
+        },
+        {
+          "name": "Manoj K Jayan",
+          "character": "CI Issac Pothan",
+          "profile": "https://image.tmdb.org/t/p/w185/fMab8GC6imzyIzdNncaFRuYGxKj.jpg"
+        },
+        {
+          "name": "Jagadish",
+          "character": "Majeed M.",
+          "profile": "https://image.tmdb.org/t/p/w185/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg"
+        },
+        {
+          "name": "Lalu Alex",
+          "character": "DYSP Bakkar Fakrudeen",
+          "profile": "https://image.tmdb.org/t/p/w185/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
+        }
+      ],
+      "directors": [
+        {
+          "name": "Tharun Moorthy",
+          "job": "Director",
+          "profile": "https://image.tmdb.org/t/p/w185/zqkNQtiWDo4kkK8gLNQRC7XA6EZ.jpg"
+        }
+      ],
+      "producers": [
+        {
+          "name": "Ashiq Usman",
+          "job": "Producer",
+          "profile": null
+        }
+      ],
+      "productionCompanies": [],
+      "overview": "Sub-inspector T. S. Lovelajan and his family struggle with the strain of his work and the toll it takes on his mental health.",
+      "watchProviders": [],
+      "watchLink": null,
+      "confidence": null,
+      "sourceCount": 0,
+      "sources": [],
+      "scores": null,
+      "ratingStatus": "unrated",
+      "isNew": false
+    },
+    {
       "id": 1788020,
       "title": "Crime 302",
       "originalTitle": "Crime 302",
